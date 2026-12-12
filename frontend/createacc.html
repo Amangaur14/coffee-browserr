@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://kit.fontawesome.com/0b8234af09.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="createacc.css">
+    <!-- Browser Tab Logo (Favicon) -->
+    <link rel="icon" type="image/png" href="coffeebr.png">
+    <title>Login/Signup</title>
+</head>
+<body>
+    <div class="auth-container">
+        <div class="auth-header">
+            <h2><i class="fa-solid fa-mug-hot"></i>Coffee Browser</h2>
+            <p>Secure Client & Member Portal</p>
+        </div>
+
+        <!--Toggle Tabs-->
+        <div class="tab-buttons">
+            <button class="tab-btn active" id="loginTab" onclick="showForm('login')">login</button>
+            <button class="tab-btn" id="signupTab" onclick="showForm('signup')">Create Account</button>
+        </div>
+
+        <!--Login Form-->
+        <form id="loginForm" class="form-box" onsubmit="handleLogin(event)">
+            <div id="loginMsg" class="msg-box"></div>
+
+            <div class="input-group">
+                <label>Email Address</label>
+                <input type="email" id="loginEmail" placeholder="Enter your email" required>
+            </div>
+
+            <div class="input-group">
+                <label>Password</label>
+                <input type="password" id="loginPassword" placeholder="Enter your password" required>
+            </div>
+
+            <p style="margin-top: 10px;">
+                <a href="forgot-password.html" style="color: #007bff; text-decoration: none;">Forgot Password?</a>
+            </p>
+
+
+            <button type="submit" class="btn-submit">Login to Profile</button>
+            <a href="index.html" class="back-home">
+                <i class="fa-solid fa-arrow-left"></i> Back to Home
+            </a>
+        </form>
+
+
+        <!--Signup form-->
+        <form id="signupForm" class="form-box hidden" onsubmit="handleSignup(event)">
+            <div id="signupMsg" class="msg-box"></div>
+
+            <div class="input-group">
+                <label>Full Name *</label>
+                <input type="text" id="regName" placeholder="Your full name" required>
+            </div>
+
+            <div class="input-group">
+                <label>Email Address *</label>
+                <input type="email" id="regEmail" placeholder="Your full name" required>
+            </div>
+
+            <div class="input-group">
+                <label>Create Password *</label>
+                <input type="password" id="regPassword" placeholder="Min 6 characters" minlength="6" required>
+            </div>
+
+            <div class="input-group">
+                <label>Phone Number</label>
+                <input type="text" id="regPhone" placeholder="+91 9876543210">
+            </div>
+
+            <div class="input-group">
+                <lable>Business / Project Type</lable>
+                <input type="text" id="regBusiness" placeholder="e.g. Website, Mobile App, portfolio">
+            </div>
+
+            <div class="input-group">
+                <label>Short Bio / requirements</label>
+                <textarea id="regBio" rows="2" placeholder="Tell us briefly about yourself or your project..."></textarea>
+            </div>
+
+            <button type="submit" class="btn-submit">Create Secure Account</button>
+            <a href="index.html" class="back-home"><i class="fa-solid fa-arrow-left"></i> Back to Home</a>
+        </form>
+    </div>
+
+
+    <!--JAVASCRIPT CODING-->
+    <script>
+        const API_URL = "http://127.0.0.1:8000";
+
+        //switch for between login and signup
+        function showForm(type) {
+            if (type === 'login') {
+                document.getElementById('loginForm').classList.remove('hidden');
+                document.getElementById('signupForm').classList.add('hidden');
+                document.getElementById('loginTab').classList.add('active');
+                document.getElementById('signupTab').classList.remove('active');
+            } else {
+                document.getElementById('signupForm').classList.remove('hidden');
+                document.getElementById('loginForm').classList.add('hidden');
+                document.getElementById('signupTab').classList.add('active');
+                document.getElementById('loginTab').classList.remove('active');
+            }
+        }
+
+        //1. signup api call
+
+        async function handleSignup(e) {
+            e.preventDefault();
+            const msgBox = document.getElementById('signupMsg');
+            msgBox.style.color = "#4e342e";
+            msgBox.innerText = "Creating account...";
+
+            const payload = {
+                full_name: document.getElementById('regName').value,
+                email: document.getElementById('regEmail').value,
+                password: document.getElementById('regPassword').value,
+                phone: document.getElementById('regPhone').value,
+                business: document.getElementById('regBusiness').value,
+                bio: document.getElementById('regBio').value,
+            };
+
+            try {
+                const res = await fetch(`${API_URL}/signup`,{
+                    method: "POST",
+                    headers: {"Content-Type": "application/json"},
+                    body: JSON.stringify(payload)
+                });
+                const data = await res.json();
+
+                if (res.ok) {
+                    msgBox.style.color = "#2e7d32";
+                    msgBox.innerText = "Account created! Switching to Login...";
+                    setTimeout(() => showForm('login'),1500);
+                } else {
+                    msgBox.style.color = '#d32f2f';
+                    msgBox.innerText = data.detail || "Signup failed!";
+                }
+            } catch (err) {
+                msgBox.style.color = "#d32f2f";
+                msgBox.innerText = "Server error! Make sure FastAPI is running.";
+            }
+        }
+
+        //2. login api call
+        async function handleLogin(e) {
+            e.preventDefault();
+            const msgBox = document.getElementById('loginMsg');
+            msgBox.style.color = "#4e342e";
+            msgBox.innerText = "Logging in...";
+
+            const payload = {
+                email: document.getElementById('loginEmail').value,
+                password: document.getElementById('loginPassword').value
+            };
+
+            try {
+                const res = await fetch(`${API_URL}/login`, {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify(payload)
+                });
+                const data = await res.json();
+
+                if (res.ok) {
+                
+                    localStorage.setItem("authToken", data.access_token);
+                    window.location.href = "profile.html";
+                } else {
+                    msgBox.style.color = "#d32f2f";
+                    msgBox.innerText = data.detail || "Invalid credentials!";
+                }
+            } catch (err) {
+                msgBox.style.color = "#d32f2f";
+                msgBox.innerText = "Server error! Make sure FastAPI is running.";
+            }
+        }
+
+        document.getElementById("delete-acc-btn").addEventListener("click", async function () {
+  if (!confirm("Are you sure you want to permanently delete your account?")) return;
+
+  const token = localStorage.getItem("access_token"); 
+
+  const response = await fetch("http://127.0.0", {
+    method: "DELETE",
+    headers: {
+      "Authorization": `Bearer ${token}`
+    }
+  });
+
+  const result = await response.json();
+  if (response.ok) {
+    localStorage.clear();
+    alert(result.message);
+    window.location.href = "createacc.html";
+  } else {
+    alert(result.detail || "Could not delete account.");
+  }
+});
+
+
+    </script>
+</body>
+</html>

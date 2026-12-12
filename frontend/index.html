@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/0b8234af09.js" crossorigin="anonymous"></script>
+    <link rel="icon" type="image/png" href="logo.png">
+    <!-- Browser Tab Logo (Favicon) -->
+    <link rel="icon" type="image/png" href="coffeebr.png">
+    <title>Coffee Browser</title>
+</head>
+<body>
+    <header class="header-container">
+        <nav>
+            <div class="link-container">
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+                <a href="#terms-condition">terms & conditions</a>
+                <a href="profile.html" id="profile-btn" title="my-profile">
+                    <i class="fa-solid fa-user"></i>
+                </a>
+                <a href="createacc.html" id="account" title="login&signup">Create Account</a>
+            </div>
+        </nav>
+        <a id="Home" href="#home" class="logo">
+            <img src="coffeebr.png" alt="Coffee Browser Logo">
+            <span>Coffee Browser</span>
+        </a>
+
+    </header>
+
+<!-- PROJECTS / PORTFOLIO SECTION -->
+<section id="projects" class="projects-section">
+  <div class="projects-container">
+    <h2>Our Featured Projects</h2>
+    <p class="projects-intro">
+      Explore some of the responsive websites, full-stack web applications, and secure backend systems built at Coffee Browser.
+    </p>
+
+    <div class="projects-grid">
+      
+      <!-- Project 1: Coffee Browser Full-Stack Portal (Aapka Asli Project!) -->
+      <div class="project-card">
+        <div class="project-icon">
+          <i class="fa-solid fa-mug-hot"></i>
+        </div>
+        <div class="project-content">
+          <h3>Coffee Browser Web Portal</h3>
+          <p>
+            A complete full-stack web application featuring secure user authentication (JWT & Bcrypt), profile management, and multi-layer security.
+          </p>
+          <div class="project-tags">
+            <span>HTML5 & CSS3</span>
+            <span>JavaScript</span>
+            <span>FastAPI</span>
+            <span>PostgreSQL</span>
+          </div>
+          <div class="project-links">
+            <a href="#home" class="btn-demo"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+            <a href="https://github.com/Amangaur14" target="_blank" rel="noopener noreferrer" class="btn-code"><i class="fa-brands fa-github"></i> Source Code</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 2: E-Commerce / Business Website -->
+      <div class="project-card">
+        <div class="project-icon">
+          <i class="fa-solid fa-store"></i>
+        </div>
+        <div class="project-content">
+          <h3>Modern Business & Storefront</h3>
+          <p>
+            High-speed responsive business website with product showcase, smooth scroll animations, and direct customer inquiry integration.
+          </p>
+          <div class="project-tags">
+            <span>HTML5</span>
+            <span>CSS3 Grid</span>
+            <span>JavaScript</span>
+          </div>
+          <div class="project-links">
+            <a href="#contact" class="btn-demo"><i class="fa-solid fa-arrow-up-right-from-square"></i> Request Demo</a>
+            <a href="https://github.com/Amangaur14" target="_blank" rel="noopener noreferrer" class="btn-code"><i class="fa-brands fa-github"></i> Source Code</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 3: Mobile App / REST API System -->
+      <div class="project-card">
+        <div class="project-icon">
+          <i class="fa-solid fa-mobile-screen-button"></i>
+        </div>
+        <div class="project-content">
+          <h3>Secure Mobile App & REST API</h3>
+          <p>
+            Cross-platform mobile app backend powered by Python REST APIs, encrypted token storage, and relational PostgreSQL database architecture.
+          </p>
+          <div class="project-tags">
+            <span>Python</span>
+            <span>FastAPI</span>
+            <span>PostgreSQL</span>
+            <span>REST API</span>
+          </div>
+          <div class="project-links">
+            <a href="#contact" class="btn-demo"><i class="fa-solid fa-arrow-up-right-from-square"></i> Request Demo</a>
+            <a href="https://github.com/Amangaur14" target="_blank" rel="noopener noreferrer" class="btn-code"><i class="fa-brands fa-github"></i> Source Code</a>
+          </div>
+        </div>
+      </div>
+
+    </div> <!-- End projects-grid -->
+  </div> <!-- End projects-container -->
+</section>
+
+    <!--MAIN CONTAINER IT IS USED FOR ABOUT, CONTACT, TERMS & CONDITIONS-->
+    <main class="mainly-container">
+        <!--About Page-->
+        <!--Outer wrapperr-->
+        <div id="about" class="about-container">
+            <!--INTRODUCTION & BRAND STORY-->
+
+            <section class="about-wrapper">
+                <h1 style="color: brown;"><i class="fa-solid fa-mug-hot" style="background-color: transparent;color: brown;"></i>About Coffee Browser</h1>
+                <p>
+                    <strong>Welcome to Coffee Browser</strong> — where great ideas brew into powerful digital experiences.<br>
+                    We specialize in designing and developing modern,<br> responsive websites and custom mobile applications tailored to help businesses grow online.
+                </p>
+                <p>
+                    Whether you are a business owner looking to launch your brand digitally or <br> a hiring team seeking a dedicated full-stack developer,
+                    we focus on clean code, high speed, and strong data security.
+                </p>
+            </section>
+
+            <!--TECH STACk / SKILLS-->
+            <section class="skills-container" style="gap: 10px;">
+                <h3>Technologies we use</h3>
+                <div class="tech-skills">
+                    <span><i class="fa-brands fa-html5"></i>HTML5</span>
+                    <span><i class="fa-brands fa-css3-alt"></i>CSS3</span>
+                    <span><i class="fa-brands fa-js"></i>JavaScript</span>
+                    <span><i class="fa-brands fa-python"></i>Python</span>
+                    <span><i class="fa-solid fa-database"></i>PostgreSQL</span>
+                </div>
+            </section>
+
+            <!--OUR Services-->
+            <section class="service-container">
+                <h3>What we build</h3>
+                <div class="Services-grid">
+                    <div class="Services-card">
+                        <i class="fa-solid fa-laptop-code"></i>
+                        <h4>Custom website</h4>
+                        <p>Fast, mobile-friendly business websites, portfolios, and e-commerce platforms built with clean UI/UX.</p>
+                    </div>
+                    
+                    <div class="Services-card">
+                        <i class="fa-solid fa-mobile-screen-button"></i>
+                        <h4>Mobile Applications</h4>
+                        <p>Smooth and reliable Android & iOS apps designed to keep your customers connected anywhere.</p>
+                    </div>
+
+                    <div class="Services-card">
+                        <i class="fa-solid fa-server"></i>
+                        <h4>Backend & Databases</h4>
+                        <p>Scalable Python APIs and structured PostgreSQL databases built to handle your business data safely.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!--SECURITY STANDARD-->
+            <section class="security-purpose">
+                <h3>How We Keep Your Website & App Safe</h3>
+                <div class="security-grid">
+                    <div class="security-card">
+                        <h4>1. Website & Network Security</h4>
+
+                        <ul>
+                            <li><strong>HTTPS / SSL Certificate:</strong> End-to-end encryption via Cloudflare or Let's Encrypt.</li>
+                            <li><strong>Cloudflare Protection:</strong> Built-in defense against DDoS attacks and fake bots.</li>
+                            <li><strong>Input Validation & XSS Prevention:</strong> Frontend & backend sanitization to block malicious scripts.</li>
+                        </ul>
+                    </div>
+
+                    <div class="security-card">
+                        <h4>2. Python Backend Security</h4>
+                        <ul>
+                            <li><strong>Password Hashing:</strong> Password secured with <code>bcrypt</code> or <code>Argon2</code> — never plain text.</li>
+                            <li><strong>Authentication & Tokens:</strong> secured JWT and <code>HttpOnly</code> cookies for safe user logins.</li>
+                            <li><strong>Environment Variables (.env):</strong> Secret keys and DB passwords isolated from source code.</li>
+                            <li><strong>Rate Limiting:</strong> Brute-force protection on login and API endpoints.</li>
+                        </ul>
+                    </div>
+
+                    <div class="security-card">
+                        <h4>3. PostgreSQL Database Security</h4>
+                        <ul>
+                            <li><strong>SQL Injection Prevention:</strong> Parameterized queries and secure ORMs (SQLAlchemy / Django ORM).</li>
+                            <li><strong>Limited DB Permissions:</strong> Role-based access instead of root superadmin privileges.</li>
+                            <li><strong>Automated Backups:</strong> Regular encrypted cloud backups for zero data loss.</li>
+                        </ul>
+                    </div>
+
+                    <div class="security-card">
+                        <h4>4. Mobile App Security</h4>
+                        <ul>
+                            <li><strong>HTTPS APIs Only:</strong> Encrypted communication between mobile apps and Python servers.</li>
+                            <li><strong>Secure Local Storage:</strong> Tokens stored inside Android Keystore and iOS Keychain.</li>
+                            <li><strong>Code Obfuscation:</strong> Protected and minified app builds to prevent reverse engineering.</li>
+                        </ul>
+                    </div>
+
+                    <!--DIRECT CONTACT / CALL TO ACTION-->
+                    <section class="Contact-purpose">
+                        <div class="contact-inform">
+                            <h3>Ready to Build Your Website or App?</h3>
+                            <p>Looking to grow your business online or hire a developer? Connect with us directly via Email, LinkedIn, or Instagram to discuss your project.</p>
+                            <p>Go to Home page and click on Contact button and Talk to me!</p>
+                        </div>
+                    </section>
+                </div>
+            </section>
+        </div>
+
+        <div class="thanks">
+            <h2>Thanku For Reading 'About Section'</h2>
+            <a href="#home">Go to Home Page</a>
+        </div>
+
+        <!--CONTACT US-->
+        <section class="contact-us">
+            <div id="contact" class="Contact-container">
+                <h1>Contact menu</h1>
+                <h2>Let's Build Something Great Together</h2>
+                <p class="contact-desc">Welcome to the Contact Section.<br>Have a project in mind, need a custom website or mobile app, or looking to hire a developer?
+                    Reach out directly via Email, LinkedIn, or Instagram—I'd love to connect and discuss your ideas.
+                </p>
+
+                <!--EMAIL CARDS-->
+                <div class="contact-cards">
+                    <a href="mailto:coffeebrowserr@gmail.com" class="contact-card email-card">
+                        <i class="fa-solid fa-envelope"></i>
+                        <h4>Email</h4>
+                        <span>coffeebrowserr@gmail.com</span>
+                    </a>
+
+                    <!--LINKEDIN CARDS-->
+                    <a href="https://www.linkedin.com/in/aman-gaur-88b549408?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" class="contact-card linkedin-card">
+                        <i class="fa-brands fa-linkedin"></i>
+                        <h4>LinkedIn</h4>
+                        <span>Connect Professionally</span>
+                    </a>
+
+                    <!--INSTAGRAM CARDS-->
+                    <a href="https://www.instagram.com/coffee_browserr?evik=MTgzaHNxdDFzZDNvYg==" target="_blank" rel="noopener noreferrer" class="contact-card insta-card">
+                        <i class="fa-brands fa-instagram"></i>
+                        <h4>Instagram</h4>
+                        <span>@coffee_browserr</span>
+                    </a>
+                </div>
+
+                <div class="return-home">
+                    <a href="#home">Go to Home Page</a>
+                </div>
+            </div>
+        </section>
+
+        <!--Terms & conditions and privacy and policy-->
+
+<section id="terms-condition">
+
+    <h1>Terms & Conditions</h1>
+    <p><strong>Last Updated:</strong> December 11, 2026</p>
+
+    <p>Welcome to Coffee Browser. By accessing our website or using our services, you agree to the following terms and conditions.</p>
+
+    <h2>1. Our Services</h2>
+    <p>Coffee Browser provides professional development services, including:</p>
+    <ul>
+        <li>Website Development</li>
+        <li>Backend Development</li>
+        <li>Mobile Application Development</li>
+        <li>API Development and Integration</li>
+        <li>Full-Stack Development</li>
+        <li>Custom Software Development</li>
+        <li>Website Maintenance</li>
+    </ul>
+
+    <h2>2. Pricing Policy</h2>
+    <p>Website, backend and mobile application development services have separate pricing. Final pricing depends on project requirements, complexity, features and estimated development time. A quotation will be shared before development begins.</p>
+
+    <h2>3. Payment Terms</h2>
+    <ul>
+        <li>50% advance payment is required before starting development.</li>
+        <li>The remaining 50% must be paid before final delivery.</li>
+        <li>Additional features may involve extra charges.</li>
+        <li>Domain, hosting and third-party services are charged separately unless agreed otherwise.</li>
+    </ul>
+
+    <h2>4. Project Requirements</h2>
+    <p>Clients must provide accurate project requirements, content, images and other necessary materials. Changes outside the agreed project scope may affect the price and delivery timeline.</p>
+
+    <h2>5. Revisions</h2>
+    <p>Each project includes up to two minor revisions unless otherwise agreed. Major design changes and additional functionality may require extra payment.</p>
+
+    <h2>6. Project Delivery</h2>
+    <p>Estimated delivery time will be agreed upon before development. Final project files and agreed ownership transfer will be provided after full payment.</p>
+
+    <h2>7. Cancellation and Refund Policy</h2>
+    <p>Cancellation and refund requests will be evaluated based on completed work, project milestones and expenses incurred. Advance payments are not automatically refundable after development begins. Applicable consumer rights remain unaffected.</p>
+
+    <h2>8. Intellectual Property</h2>
+    <p>Ownership of agreed custom deliverables will be transferred to the client after full payment, subject to third-party licenses and pre-existing components. Coffee Browser may display completed projects in its portfolio unless a written confidentiality agreement states otherwise.</p>
+
+    <h2>9. Maintenance and Support</h2>
+    <p>Maintenance and technical support depend on the selected service agreement. New features, redesigns and major modifications may involve additional charges.</p>
+
+    <h2>10. Limitation of Liability</h2>
+    <p>Coffee Browser makes reasonable efforts to provide reliable development services but cannot guarantee uninterrupted operation or protection against every technical issue or third-party service failure.</p>
+
+    <h2>11. Changes to Terms</h2>
+    <p>Coffee Browser reserves the right to update these Terms & Conditions when necessary. Updated terms will be published on this page.</p>
+
+    <h2>12. Governing Law</h2>
+    <p>These Terms & Conditions are governed by the applicable laws of India.</p>
+
+    <hr>
+
+    <h1>Privacy Policy</h1>
+    <p><strong>Last Updated:</strong> December 11, 2026</p>
+
+    <p>At Coffee Browser, we respect your privacy. This Privacy Policy explains how we collect, use and protect your personal information.</p>
+
+    <h2>1. Information We Collect</h2>
+    <p>We may collect the following information when you contact us or request our services:</p>
+    <ul>
+        <li>Name</li>
+        <li>Email Address</li>
+        <li>Phone Number</li>
+        <li>Business Information</li>
+        <li>Project Requirements</li>
+        <li>Information submitted through contact forms</li>
+    </ul>
+
+    <h2>2. How We Use Your Information</h2>
+    <p>We may use your information to:</p>
+    <ul>
+        <li>Respond to customer inquiries.</li>
+        <li>Prepare project quotations.</li>
+        <li>Provide development services.</li>
+        <li>Communicate project updates.</li>
+        <li>Improve our website and services.</li>
+    </ul>
+
+    <h2>3. Information Sharing</h2>
+    <p>Coffee Browser does not sell personal information. Information may be shared with necessary service providers to deliver our services or when required by law.</p>
+
+    <h2>4. Data Security</h2>
+    <p>We take reasonable technical and organizational measures to protect personal information against unauthorized access, loss or misuse.</p>
+
+    <h2>5. Cookies</h2>
+    <p>Our website may use cookies or similar technologies to improve functionality and understand visitor activity. Visitors can manage cookies through their browser settings.</p>
+
+    <h2>6. Third-Party Services</h2>
+    <p>Our website may contain links to third-party websites or use external services. Their privacy practices are governed by their respective policies.</p>
+
+    <h2>7. Data Retention</h2>
+    <p>We retain personal information only for as long as reasonably necessary for the purposes described in this policy or as required by applicable law.</p>
+
+    <h2>8. Your Privacy Rights</h2>
+    <p>You may request access, correction or deletion of your personal information, subject to applicable legal requirements.</p>
+
+    <h2>9. Children's Privacy</h2>
+    <p>We do not knowingly collect children's personal information in violation of applicable laws.</p>
+
+    <h2>10. Policy Updates</h2>
+    <p>Coffee Browser may update this Privacy Policy from time to time. Changes will be published on this page.</p>
+
+    <div class="return-home">
+        <a href="#home">Go to Home Page</a>
+    </div>
+
+</section>
+
+    </main>
+
+
+<footer class="coffee-footer">
+
+    <div class="footer-container">
+
+        <!-- Brand Section -->
+        <div class="footer-brand">
+            <h2>☕ Coffee Browser</h2>
+            <p>
+                Turning Ideas Into Digital Solutions.
+                We build modern websites, powerful backends
+                and innovative mobile applications.
+            </p>
+
+            <div class="footer-social">
+                <a href="https://www.instagram.com/coffee_browserr?evik=MTgzaHNxdDFzZDNvYg==" target="_blank">Instagram</a>
+                <a href="https://www.linkedin.com/in/aman-gaur-88b549408?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank">LinkedIn</a>
+                <a href="https://github.com/Amangaur14" target="_blank">GitHub</a>
+            </div>
+        </div>
+
+        <!-- Services -->
+        <div class="footer-links">
+            <h3>Our Services</h3>
+            <a href="#">Website Development</a>
+            <a href="#">Backend Development</a>
+            <a href="#">Mobile Applications</a>
+            <a href="#">API Development</a>
+            <a href="#">Custom Software</a>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <a href="/">Home</a>
+            <a href="#about">About Us</a>
+            <a href="#projects">Our Projects</a>
+            <a href="#contact">Contact Us</a>
+            <a href="#terms-privacy">Terms & Privacy</a>
+        </div>
+
+        <!-- Contact -->
+        <div class="footer-contact">
+            <h3>Get In Touch</h3>
+            <p>Have a project idea? Let's build something amazing.</p>
+            <p>Email: coffeebrowserr@gmail.com</p>
+            <p>Location: India</p>
+            <a href="#contact" class="footer-btn">
+                Start a Project →
+            </a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>
+            © 2026 Coffee Browser.
+            All Rights Reserved.
+        </p>
+        <p>Designed & Developed with ❤️ by Coffee Browser</p>
+    </div>
+
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,139 @@
+ * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: #f4f1ee;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    .auth-container {
+      background-color: #ffffff;
+      width: 100%;
+      max-width: 440px;
+      border-radius: 14px;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+      border-top: 6px solid #4e342e;
+      overflow: hidden;
+    }
+
+    .auth-header {
+      text-align: center;
+      padding: 28px 20px 15px 20px;
+    }
+
+    .auth-header h2 {
+      color: #3e2723;
+      font-size: 26px;
+      margin-bottom: 5px;
+    }
+
+    .auth-header p {
+      color: #6d4c41;
+      font-size: 14px;
+    }
+
+    /* Switch Tabs (Login / Signup) */
+    .tab-buttons {
+      display: flex;
+      border-bottom: 2px solid #f0ebe8;
+    }
+
+    .tab-btn {
+      flex: 1;
+      padding: 14px;
+      background: none;
+      border: none;
+      font-size: 16px;
+      font-weight: 600;
+      color: #777777;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .tab-btn.active {
+      color: #3e2723;
+      border-bottom: 3px solid #4e342e;
+      background-color: #faf9f6;
+    }
+
+    /* Forms */
+    .form-box {
+      padding: 25px 30px 30px 30px;
+    }
+
+    .input-group {
+      margin-bottom: 16px;
+    }
+
+    .input-group label {
+      display: block;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: #3e2723;
+      margin-bottom: 6px;
+    }
+
+    .input-group input, .input-group textarea {
+      width: 100%;
+      padding: 11px 14px;
+      border: 1px solid #d7ccc8;
+      border-radius: 8px;
+      font-size: 15px;
+      outline: none;
+      transition: border-color 0.3s ease;
+    }
+
+    .input-group input:focus, .input-group textarea:focus {
+      border-color: #4e342e;
+    }
+
+    .btn-submit {
+      width: 100%;
+      background-color: #4e342e;
+      color: #ffffff;
+      border: none;
+      padding: 13px;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      margin-top: 8px;
+      transition: background-color 0.3s ease;
+    }
+
+    .btn-submit:hover {
+      background-color: #3e2723;
+    }
+
+    .back-home {
+      display: block;
+      text-align: center;
+      margin-top: 18px;
+      color: #6d4c41;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    .back-home:hover {
+      text-decoration: underline;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    .msg-box {
+      text-align: center;
+      font-size: 14px;
+      margin-bottom: 12px;
+      font-weight: 600;
+    }
